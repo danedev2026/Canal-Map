@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:13:09Z",
+  "updated": "2026-12-26T12:35:13Z",
   "source": "Canal & River Trust notices",
   "stoppages": [
     {
@@ -1587,19 +1587,6 @@
       "lat": 51.1334,
       "lon": -3.0037,
       "url": "https://canalrivertrust.org.uk/notices/01a2608e-7c0a-7923-bc23-b55471412be4"
-    },
-    {
-      "id": "01a241ab-54eb-796b-afc6-f27868d2bc01",
-      "title": "Bridge 2A, Saxilby Footbridge to Bridge 3A, Saxilby Moorings Footbridge",
-      "type": "Advice",
-      "reason": "Event",
-      "waterway": "Fossdyke Canal",
-      "state": "advisory",
-      "start": "2026-12-26T10:00:00+00:00",
-      "end": "2026-12-26T12:00:00+00:00",
-      "lat": 53.266,
-      "lon": -0.6616,
-      "url": "https://canalrivertrust.org.uk/notices/01a241ab-54eb-796b-afc6-f27868d2bc01"
     },
     {
       "id": "01a2840c-cd96-7c43-a5c5-2c058e870652",
