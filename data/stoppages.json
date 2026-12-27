@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:35:13Z",
+  "updated": "2026-12-27T12:47:18Z",
   "source": "Canal & River Trust notices",
   "stoppages": [
     {
@@ -120,19 +120,6 @@
       "url": "https://canalrivertrust.org.uk/notices/01a211d0-6267-7cbb-8d5e-a73920738ae5"
     },
     {
-      "id": "019ef3d7-7c49-7754-9a4e-e1f8712ff795",
-      "title": "Purton Upstream Safety Gates, Purton, Berkeley",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Gloucester & Sharpness Canal",
-      "state": "closed",
-      "start": "2027-03-01T08:00:00+00:00",
-      "end": "2027-03-11T16:00:00+00:00",
-      "lat": 51.737,
-      "lon": -2.4487,
-      "url": "https://canalrivertrust.org.uk/notices/019ef3d7-7c49-7754-9a4e-e1f8712ff795"
-    },
-    {
       "id": "019ef504-30bc-76f7-bd04-24dee65613ff",
       "title": "Between Lock 8, Branston Lock & Bridge 33E, Ordish Bridge",
       "type": "Navigation and Towpath Closure",
@@ -144,6 +131,19 @@
       "lat": 52.7945,
       "lon": -1.6748,
       "url": "https://canalrivertrust.org.uk/notices/019ef504-30bc-76f7-bd04-24dee65613ff"
+    },
+    {
+      "id": "019ef3d7-7c49-7754-9a4e-e1f8712ff795",
+      "title": "Purton Upstream Safety Gates, Purton, Berkeley",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Gloucester & Sharpness Canal",
+      "state": "closed",
+      "start": "2027-03-01T08:00:00+00:00",
+      "end": "2027-03-11T16:00:00+00:00",
+      "lat": 51.737,
+      "lon": -2.4487,
+      "url": "https://canalrivertrust.org.uk/notices/019ef3d7-7c49-7754-9a4e-e1f8712ff795"
     },
     {
       "id": "01a264a6-9164-7487-b36a-18a1ac6c7159",
@@ -198,6 +198,71 @@
       "url": "https://canalrivertrust.org.uk/notices/01a11b03-f5b1-7e88-aee7-303b5d0678f2"
     },
     {
+      "id": "01a27915-4206-7a5c-8471-100d8133b2fa",
+      "title": "Lock 1, Hurleston locks",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Llangollen Canal",
+      "state": "closed",
+      "start": "2027-02-22T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 53.0937,
+      "lon": -2.5606,
+      "url": "https://canalrivertrust.org.uk/notices/01a27915-4206-7a5c-8471-100d8133b2fa"
+    },
+    {
+      "id": "019fd72a-5c0d-71ee-825a-0e3dafedc91e",
+      "title": "Curzon Viaduct (High Speed 2) Curzon Street Birmingham",
+      "type": "Navigation and Towpath Closure",
+      "reason": "3rd Party Works",
+      "waterway": "Digbeth Branch (Birm'm & Fazeley), Grand Union Canal",
+      "state": "closed",
+      "start": "2027-02-22T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 52.49,
+      "lon": -1.8879,
+      "url": "https://canalrivertrust.org.uk/notices/019fd72a-5c0d-71ee-825a-0e3dafedc91e"
+    },
+    {
+      "id": "019dd438-cf82-738e-aa18-886eb490b118",
+      "title": "Lock 29E Marsden, Huddersfield",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Huddersfield Narrow Canal",
+      "state": "closed",
+      "start": "2027-02-22T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 53.6146,
+      "lon": -1.9052,
+      "url": "https://canalrivertrust.org.uk/notices/019dd438-cf82-738e-aa18-886eb490b118"
+    },
+    {
+      "id": "019dd432-9c5f-7b49-8462-e36a998bc0f9",
+      "title": "Lock 59, Winkwell Locks",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Grand Union Canal",
+      "state": "closed",
+      "start": "2027-02-22T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 51.7474,
+      "lon": -0.5235,
+      "url": "https://canalrivertrust.org.uk/notices/019dd432-9c5f-7b49-8462-e36a998bc0f9"
+    },
+    {
+      "id": "019dd3ac-4841-7264-b2dc-a80cfd7160ea",
+      "title": "Lock 5. Audlem Lock Flight",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Shropshire Union Canal",
+      "state": "closed",
+      "start": "2027-02-22T08:00:00+00:00",
+      "end": "2027-03-05T16:00:00+00:00",
+      "lat": 52.9877,
+      "lon": -2.51,
+      "url": "https://canalrivertrust.org.uk/notices/019dd3ac-4841-7264-b2dc-a80cfd7160ea"
+    },
+    {
       "id": "01a1cf3f-edbb-7417-aefe-fc1ee8d17d47",
       "title": "High Speed 2 - Curzon 3 Viaduct, south of Curzon Street, Birmingham, Digbeth Branch",
       "type": "Navigation Restriction and Towpath Closure",
@@ -224,71 +289,6 @@
       "url": "https://canalrivertrust.org.uk/notices/01a28943-f757-70cb-a5b7-e5b81e71fd79"
     },
     {
-      "id": "019fd72a-5c0d-71ee-825a-0e3dafedc91e",
-      "title": "Curzon Viaduct (High Speed 2) Curzon Street Birmingham",
-      "type": "Navigation and Towpath Closure",
-      "reason": "3rd Party Works",
-      "waterway": "Digbeth Branch (Birm'm & Fazeley), Grand Union Canal",
-      "state": "closed",
-      "start": "2027-02-22T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 52.49,
-      "lon": -1.8879,
-      "url": "https://canalrivertrust.org.uk/notices/019fd72a-5c0d-71ee-825a-0e3dafedc91e"
-    },
-    {
-      "id": "019dd3ac-4841-7264-b2dc-a80cfd7160ea",
-      "title": "Lock 5. Audlem Lock Flight",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Shropshire Union Canal",
-      "state": "closed",
-      "start": "2027-02-22T08:00:00+00:00",
-      "end": "2027-03-05T16:00:00+00:00",
-      "lat": 52.9877,
-      "lon": -2.51,
-      "url": "https://canalrivertrust.org.uk/notices/019dd3ac-4841-7264-b2dc-a80cfd7160ea"
-    },
-    {
-      "id": "01a27915-4206-7a5c-8471-100d8133b2fa",
-      "title": "Lock 1, Hurleston locks",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Llangollen Canal",
-      "state": "closed",
-      "start": "2027-02-22T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 53.0937,
-      "lon": -2.5606,
-      "url": "https://canalrivertrust.org.uk/notices/01a27915-4206-7a5c-8471-100d8133b2fa"
-    },
-    {
-      "id": "019dd432-9c5f-7b49-8462-e36a998bc0f9",
-      "title": "Lock 59, Winkwell Locks",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Grand Union Canal",
-      "state": "closed",
-      "start": "2027-02-22T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 51.7474,
-      "lon": -0.5235,
-      "url": "https://canalrivertrust.org.uk/notices/019dd432-9c5f-7b49-8462-e36a998bc0f9"
-    },
-    {
-      "id": "019dd438-cf82-738e-aa18-886eb490b118",
-      "title": "Lock 29E Marsden, Huddersfield",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Huddersfield Narrow Canal",
-      "state": "closed",
-      "start": "2027-02-22T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 53.6146,
-      "lon": -1.9052,
-      "url": "https://canalrivertrust.org.uk/notices/019dd438-cf82-738e-aa18-886eb490b118"
-    },
-    {
       "id": "01a2642d-b6fc-7ea9-ae79-1f7fc3f9bc83",
       "title": "Bridge 19, Sims Swing-Bridge",
       "type": "Navigation Restriction",
@@ -300,19 +300,6 @@
       "lat": 51.838,
       "lon": -2.278,
       "url": "https://canalrivertrust.org.uk/notices/01a2642d-b6fc-7ea9-ae79-1f7fc3f9bc83"
-    },
-    {
-      "id": "019dcf30-7055-7f84-adb3-95b67e7c8934",
-      "title": "Lock 23, Stoke Hammond Lock",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Grand Union Canal",
-      "state": "closed",
-      "start": "2027-02-15T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 51.9613,
-      "lon": -0.7109,
-      "url": "https://canalrivertrust.org.uk/notices/019dcf30-7055-7f84-adb3-95b67e7c8934"
     },
     {
       "id": "019f030c-eb15-7f73-bb9a-caf546bc453c",
@@ -328,6 +315,19 @@
       "url": "https://canalrivertrust.org.uk/notices/019f030c-eb15-7f73-bb9a-caf546bc453c"
     },
     {
+      "id": "019dcf30-7055-7f84-adb3-95b67e7c8934",
+      "title": "Lock 23, Stoke Hammond Lock",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Grand Union Canal",
+      "state": "closed",
+      "start": "2027-02-15T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 51.9613,
+      "lon": -0.7109,
+      "url": "https://canalrivertrust.org.uk/notices/019dcf30-7055-7f84-adb3-95b67e7c8934"
+    },
+    {
       "id": "01a2a877-ad65-740a-8b2f-e8b3510a6c65",
       "title": " Bridge 167, Dadford's Bridge to Bridge 143, White Hart Bridge",
       "type": "Advice",
@@ -339,19 +339,6 @@
       "lat": 51.8942,
       "lon": -3.2879,
       "url": "https://canalrivertrust.org.uk/notices/01a2a877-ad65-740a-8b2f-e8b3510a6c65"
-    },
-    {
-      "id": "01a2a86b-dce6-7d3d-adb0-27493ba368f7",
-      "title": "Lock 6, Diglis to Lock 7, Bevere Lock",
-      "type": "Advice",
-      "reason": "Event",
-      "waterway": "River Severn Navigation",
-      "state": "advisory",
-      "start": "2027-02-13T07:00:00+00:00",
-      "end": "2027-02-13T17:30:00+00:00",
-      "lat": 52.178,
-      "lon": -2.225,
-      "url": "https://canalrivertrust.org.uk/notices/01a2a86b-dce6-7d3d-adb0-27493ba368f7"
     },
     {
       "id": "01a2a3ba-d06b-7c6d-a64a-29c5143c7114",
@@ -367,17 +354,17 @@
       "url": "https://canalrivertrust.org.uk/notices/01a2a3ba-d06b-7c6d-a64a-29c5143c7114"
     },
     {
-      "id": "019efedd-fdc3-7b79-a2ca-78d9b2427123",
-      "title": "Lock 74  of the Wigan Flight",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Leeds & Liverpool Canal",
-      "state": "closed",
-      "start": "2027-02-10T08:00:00+00:00",
-      "end": "2027-02-26T16:00:00+00:00",
-      "lat": 53.5399,
-      "lon": -2.6253,
-      "url": "https://canalrivertrust.org.uk/notices/019efedd-fdc3-7b79-a2ca-78d9b2427123"
+      "id": "01a2a86b-dce6-7d3d-adb0-27493ba368f7",
+      "title": "Lock 6, Diglis to Lock 7, Bevere Lock",
+      "type": "Advice",
+      "reason": "Event",
+      "waterway": "River Severn Navigation",
+      "state": "advisory",
+      "start": "2027-02-13T07:00:00+00:00",
+      "end": "2027-02-13T17:30:00+00:00",
+      "lat": 52.178,
+      "lon": -2.225,
+      "url": "https://canalrivertrust.org.uk/notices/01a2a86b-dce6-7d3d-adb0-27493ba368f7"
     },
     {
       "id": "01a288e3-0c5a-79d2-a101-28366ef3b143",
@@ -393,6 +380,19 @@
       "url": "https://canalrivertrust.org.uk/notices/01a288e3-0c5a-79d2-a101-28366ef3b143"
     },
     {
+      "id": "019efedd-fdc3-7b79-a2ca-78d9b2427123",
+      "title": "Lock 74  of the Wigan Flight",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Leeds & Liverpool Canal",
+      "state": "closed",
+      "start": "2027-02-10T08:00:00+00:00",
+      "end": "2027-02-26T16:00:00+00:00",
+      "lat": 53.5399,
+      "lon": -2.6253,
+      "url": "https://canalrivertrust.org.uk/notices/019efedd-fdc3-7b79-a2ca-78d9b2427123"
+    },
+    {
       "id": "01a288e0-894e-772c-87f0-bb2008630b0f",
       "title": "Navigation Restriction - Sheffield & South Yorkshire Nav, Long Sandal Railway Bridge, Long Sandall",
       "type": "Navigation Restriction",
@@ -406,19 +406,6 @@
       "url": "https://canalrivertrust.org.uk/notices/01a288e0-894e-772c-87f0-bb2008630b0f"
     },
     {
-      "id": "01a27a8a-e20b-70c5-b155-30e646cc8382",
-      "title": "Horninglow Bridge 32 Gas Pipe repairs. Horninglow Road, Burton on Trent",
-      "type": "Navigation and Towpath Closure",
-      "reason": "3rd Party Works",
-      "waterway": "Trent & Mersey Canal",
-      "state": "closed",
-      "start": "2027-02-08T08:00:00+00:00",
-      "end": "2027-02-21T16:00:00+00:00",
-      "lat": 52.8191,
-      "lon": -1.6399,
-      "url": "https://canalrivertrust.org.uk/notices/01a27a8a-e20b-70c5-b155-30e646cc8382"
-    },
-    {
       "id": "019efe29-4724-75b8-96e4-95d764c8aafa",
       "title": "Lock 7, Bath Bottom Lock",
       "type": "Navigation and Towpath Closure",
@@ -430,6 +417,19 @@
       "lat": 51.3769,
       "lon": -2.3524,
       "url": "https://canalrivertrust.org.uk/notices/019efe29-4724-75b8-96e4-95d764c8aafa"
+    },
+    {
+      "id": "01a27a8a-e20b-70c5-b155-30e646cc8382",
+      "title": "Horninglow Bridge 32 Gas Pipe repairs. Horninglow Road, Burton on Trent",
+      "type": "Navigation and Towpath Closure",
+      "reason": "3rd Party Works",
+      "waterway": "Trent & Mersey Canal",
+      "state": "closed",
+      "start": "2027-02-08T08:00:00+00:00",
+      "end": "2027-02-21T16:00:00+00:00",
+      "lat": 52.8191,
+      "lon": -1.6399,
+      "url": "https://canalrivertrust.org.uk/notices/01a27a8a-e20b-70c5-b155-30e646cc8382"
     },
     {
       "id": "01a2847b-fc9b-7666-b3ff-8b5a92f44009",
@@ -484,19 +484,6 @@
       "url": "https://canalrivertrust.org.uk/notices/01a2a3ad-c613-7fb6-8ff8-ccb474394f34"
     },
     {
-      "id": "019dd42a-3a47-7e5e-a8fa-8568d76e9ab7",
-      "title": "Lock 50, Bushes Lock",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Grand Union Canal",
-      "state": "closed",
-      "start": "2027-02-01T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 51.7677,
-      "lon": -0.5824,
-      "url": "https://canalrivertrust.org.uk/notices/019dd42a-3a47-7e5e-a8fa-8568d76e9ab7"
-    },
-    {
       "id": "01a1aabc-6286-7006-a184-60782e4a683b",
       "title": "Lock 56, River Lock, Stratford on Avon Basin",
       "type": "Navigation Closure",
@@ -508,6 +495,32 @@
       "lat": 52.1915,
       "lon": -1.7024,
       "url": "https://canalrivertrust.org.uk/notices/01a1aabc-6286-7006-a184-60782e4a683b"
+    },
+    {
+      "id": "019dcede-7f7f-78be-8a34-4608c4a57721",
+      "title": "Mann Island Lock, Liverpool",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Liverpool Link",
+      "state": "closed",
+      "start": "2027-02-01T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 53.4029,
+      "lon": -2.9942,
+      "url": "https://canalrivertrust.org.uk/notices/019dcede-7f7f-78be-8a34-4608c4a57721"
+    },
+    {
+      "id": "019dd42a-3a47-7e5e-a8fa-8568d76e9ab7",
+      "title": "Lock 50, Bushes Lock",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Grand Union Canal",
+      "state": "closed",
+      "start": "2027-02-01T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 51.7677,
+      "lon": -0.5824,
+      "url": "https://canalrivertrust.org.uk/notices/019dd42a-3a47-7e5e-a8fa-8568d76e9ab7"
     },
     {
       "id": "019fccaa-42ce-7065-bb7c-c8ccb5ed75a8",
@@ -534,19 +547,6 @@
       "lat": 53.4807,
       "lon": -2.18,
       "url": "https://canalrivertrust.org.uk/notices/019eda6e-1fa6-71fd-847d-81732048da21"
-    },
-    {
-      "id": "019dcede-7f7f-78be-8a34-4608c4a57721",
-      "title": "Mann Island Lock, Liverpool",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Liverpool Link",
-      "state": "closed",
-      "start": "2027-02-01T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 53.4029,
-      "lon": -2.9942,
-      "url": "https://canalrivertrust.org.uk/notices/019dcede-7f7f-78be-8a34-4608c4a57721"
     },
     {
       "id": "01a2a3a3-dcfe-7959-80ac-6b8763656201",
@@ -627,19 +627,6 @@
       "url": "https://canalrivertrust.org.uk/notices/019de363-1518-7d08-8767-70f9e7388fbb"
     },
     {
-      "id": "01a211ed-7819-720d-abf9-63a371d740ae",
-      "title": "Sheffield Bernard Road Bridge 5",
-      "type": "Navigation and Towpath Closure",
-      "reason": "3rd Party Works",
-      "waterway": "Sheffield & Tinsley Canal",
-      "state": "closed",
-      "start": "2027-01-25T08:00:00+00:00",
-      "end": "2027-02-07T16:00:00+00:00",
-      "lat": 53.3872,
-      "lon": -1.4481,
-      "url": "https://canalrivertrust.org.uk/notices/01a211ed-7819-720d-abf9-63a371d740ae"
-    },
-    {
       "id": "01a29e3e-91e9-774d-98fb-6246e34cde20",
       "title": "Bridge 40 Taverners Bridge to Culvert 16, Atherstone",
       "type": "Advice",
@@ -664,6 +651,19 @@
       "lat": 51.5413,
       "lon": -0.1451,
       "url": "https://canalrivertrust.org.uk/notices/01a2a1f5-214a-7ef5-a16d-6a5d5ada8041"
+    },
+    {
+      "id": "01a211ed-7819-720d-abf9-63a371d740ae",
+      "title": "Sheffield Bernard Road Bridge 5",
+      "type": "Navigation and Towpath Closure",
+      "reason": "3rd Party Works",
+      "waterway": "Sheffield & Tinsley Canal",
+      "state": "closed",
+      "start": "2027-01-25T08:00:00+00:00",
+      "end": "2027-02-07T16:00:00+00:00",
+      "lat": 53.3872,
+      "lon": -1.4481,
+      "url": "https://canalrivertrust.org.uk/notices/01a211ed-7819-720d-abf9-63a371d740ae"
     },
     {
       "id": "01a260d5-1be8-7bf8-8b47-a3543e443488",
@@ -731,6 +731,19 @@
       "url": "https://canalrivertrust.org.uk/notices/01a29e3e-7f63-70fd-9b3f-8005c34b284f"
     },
     {
+      "id": "01a2a22f-3da9-7731-b5eb-0fba0991b91a",
+      "title": "Advice - Oxford Canal, Bridge 200A (Railway), Middle Aston",
+      "type": "Advice",
+      "reason": "3rd Party Works",
+      "waterway": "Oxford Canal",
+      "state": "advisory",
+      "start": "2027-01-18T08:00:00+00:00",
+      "end": "2027-01-22T16:00:00+00:00",
+      "lat": 51.9375,
+      "lon": -1.2898,
+      "url": "https://canalrivertrust.org.uk/notices/01a2a22f-3da9-7731-b5eb-0fba0991b91a"
+    },
+    {
       "id": "019ef3e8-c049-7ab0-8584-ef83c55b181e",
       "title": "High Orchard Bridge, St Annes Way, Gloucester",
       "type": "Navigation and Towpath Closure",
@@ -755,19 +768,6 @@
       "lat": 53.278,
       "lon": -2.5162,
       "url": "https://canalrivertrust.org.uk/notices/01a2a3a6-db44-70c1-bd16-838dabe97e55"
-    },
-    {
-      "id": "01a2a22f-3da9-7731-b5eb-0fba0991b91a",
-      "title": "Advice - Oxford Canal, Bridge 200A (Railway), Middle Aston",
-      "type": "Advice",
-      "reason": "3rd Party Works",
-      "waterway": "Oxford Canal",
-      "state": "advisory",
-      "start": "2027-01-18T08:00:00+00:00",
-      "end": "2027-01-22T16:00:00+00:00",
-      "lat": 51.9375,
-      "lon": -1.2898,
-      "url": "https://canalrivertrust.org.uk/notices/01a2a22f-3da9-7731-b5eb-0fba0991b91a"
     },
     {
       "id": "01a260be-6337-7be4-b0e7-1365151ea84c",
@@ -822,45 +822,6 @@
       "url": "https://canalrivertrust.org.uk/notices/019dd9d5-cffb-78b2-824e-0ff1c77ef703"
     },
     {
-      "id": "01a07b01-6d05-7425-9dd5-cd7fa012584b",
-      "title": "Lock 69, Brynich Lock",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Monmouthshire & Brecon Canal",
-      "state": "closed",
-      "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-02-12T16:00:00+00:00",
-      "lat": 51.9369,
-      "lon": -3.3439,
-      "url": "https://canalrivertrust.org.uk/notices/01a07b01-6d05-7425-9dd5-cd7fa012584b"
-    },
-    {
-      "id": "01a27921-e92b-7f12-b60c-43d9c1cdd996",
-      "title": "Lock 72, Middlewich, Cheshire",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Trent & Mersey Canal",
-      "state": "closed",
-      "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-01-15T16:00:00+00:00",
-      "lat": 53.1901,
-      "lon": -2.4392,
-      "url": "https://canalrivertrust.org.uk/notices/01a27921-e92b-7f12-b60c-43d9c1cdd996"
-    },
-    {
-      "id": "019efe33-9592-79f1-b9ca-e5cbb66ea76e",
-      "title": "Between Bridge 60, Town Bridge and Bridge 58, A339 flyover, Newbury ",
-      "type": "Navigation and Towpath Closure",
-      "reason": "3rd Party Works",
-      "waterway": "Kennet & Avon Canal",
-      "state": "closed",
-      "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-02-26T16:00:00+00:00",
-      "lat": 51.4019,
-      "lon": -1.3199,
-      "url": "https://canalrivertrust.org.uk/notices/019efe33-9592-79f1-b9ca-e5cbb66ea76e"
-    },
-    {
       "id": "01a25677-3caa-7686-93e2-7b1331cdfa42",
       "title": "Between Locks 7 and 13, Long Buckby Flight",
       "type": "Navigation Closure",
@@ -872,32 +833,6 @@
       "lat": 52.2856,
       "lon": -1.1137,
       "url": "https://canalrivertrust.org.uk/notices/01a25677-3caa-7686-93e2-7b1331cdfa42"
-    },
-    {
-      "id": "019ef406-bcf6-749d-adc5-5be0f96393f1",
-      "title": "Lock 19, Stoke Bruerne",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Grand Union Canal",
-      "state": "closed",
-      "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 52.1342,
-      "lon": -0.9066,
-      "url": "https://canalrivertrust.org.uk/notices/019ef406-bcf6-749d-adc5-5be0f96393f1"
-    },
-    {
-      "id": "01a07afa-4c85-7f95-9001-b0e1de16b0db",
-      "title": "Lock 65, Coombes Lock",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Monmouthshire & Brecon Canal",
-      "state": "closed",
-      "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-02-12T16:00:00+00:00",
-      "lat": 51.8703,
-      "lon": -3.2446,
-      "url": "https://canalrivertrust.org.uk/notices/01a07afa-4c85-7f95-9001-b0e1de16b0db"
     },
     {
       "id": "01a27a7f-9b17-7aa2-a466-645904bd7cb1",
@@ -913,17 +848,43 @@
       "url": "https://canalrivertrust.org.uk/notices/01a27a7f-9b17-7aa2-a466-645904bd7cb1"
     },
     {
-      "id": "01a2645e-67ff-7178-af13-cff91a3ff7a8",
-      "title": "Lock 42 East, Marsden",
+      "id": "01a27921-e92b-7f12-b60c-43d9c1cdd996",
+      "title": "Lock 72, Middlewich, Cheshire",
       "type": "Navigation Closure",
       "reason": "Repair",
-      "waterway": "Huddersfield Narrow Canal",
+      "waterway": "Trent & Mersey Canal",
       "state": "closed",
       "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-01-29T16:00:00+00:00",
-      "lat": 53.6028,
-      "lon": -1.9284,
-      "url": "https://canalrivertrust.org.uk/notices/01a2645e-67ff-7178-af13-cff91a3ff7a8"
+      "end": "2027-01-15T16:00:00+00:00",
+      "lat": 53.1901,
+      "lon": -2.4392,
+      "url": "https://canalrivertrust.org.uk/notices/01a27921-e92b-7f12-b60c-43d9c1cdd996"
+    },
+    {
+      "id": "01a07b01-6d05-7425-9dd5-cd7fa012584b",
+      "title": "Lock 69, Brynich Lock",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Monmouthshire & Brecon Canal",
+      "state": "closed",
+      "start": "2027-01-11T08:00:00+00:00",
+      "end": "2027-02-12T16:00:00+00:00",
+      "lat": 51.9369,
+      "lon": -3.3439,
+      "url": "https://canalrivertrust.org.uk/notices/01a07b01-6d05-7425-9dd5-cd7fa012584b"
+    },
+    {
+      "id": "019efe33-9592-79f1-b9ca-e5cbb66ea76e",
+      "title": "Between Bridge 60, Town Bridge and Bridge 58, A339 flyover, Newbury ",
+      "type": "Navigation and Towpath Closure",
+      "reason": "3rd Party Works",
+      "waterway": "Kennet & Avon Canal",
+      "state": "closed",
+      "start": "2027-01-11T08:00:00+00:00",
+      "end": "2027-02-26T16:00:00+00:00",
+      "lat": 51.4019,
+      "lon": -1.3199,
+      "url": "https://canalrivertrust.org.uk/notices/019efe33-9592-79f1-b9ca-e5cbb66ea76e"
     },
     {
       "id": "019dcf14-1fc3-784d-b54b-45eca03f88d4",
@@ -939,19 +900,6 @@
       "url": "https://canalrivertrust.org.uk/notices/019dcf14-1fc3-784d-b54b-45eca03f88d4"
     },
     {
-      "id": "019dd9d2-2878-7617-a1e4-39f82fa04d90",
-      "title": "Lock 17, Stoke Bruerne",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Grand Union Canal",
-      "state": "closed",
-      "start": "2027-01-11T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 52.1366,
-      "lon": -0.9083,
-      "url": "https://canalrivertrust.org.uk/notices/019dd9d2-2878-7617-a1e4-39f82fa04d90"
-    },
-    {
       "id": "01a0d2b2-5e87-7da8-a2ac-92f1cf281449",
       "title": "Bridge 17, Loco Lift bridge, located Quay Street, Huddersfield ",
       "type": "Navigation and Towpath Closure",
@@ -963,6 +911,58 @@
       "lat": 53.6477,
       "lon": -1.7753,
       "url": "https://canalrivertrust.org.uk/notices/01a0d2b2-5e87-7da8-a2ac-92f1cf281449"
+    },
+    {
+      "id": "019ef406-bcf6-749d-adc5-5be0f96393f1",
+      "title": "Lock 19, Stoke Bruerne",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Grand Union Canal",
+      "state": "closed",
+      "start": "2027-01-11T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 52.1342,
+      "lon": -0.9066,
+      "url": "https://canalrivertrust.org.uk/notices/019ef406-bcf6-749d-adc5-5be0f96393f1"
+    },
+    {
+      "id": "01a2645e-67ff-7178-af13-cff91a3ff7a8",
+      "title": "Lock 42 East, Marsden",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Huddersfield Narrow Canal",
+      "state": "closed",
+      "start": "2027-01-11T08:00:00+00:00",
+      "end": "2027-01-29T16:00:00+00:00",
+      "lat": 53.6028,
+      "lon": -1.9284,
+      "url": "https://canalrivertrust.org.uk/notices/01a2645e-67ff-7178-af13-cff91a3ff7a8"
+    },
+    {
+      "id": "01a07afa-4c85-7f95-9001-b0e1de16b0db",
+      "title": "Lock 65, Coombes Lock",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Monmouthshire & Brecon Canal",
+      "state": "closed",
+      "start": "2027-01-11T08:00:00+00:00",
+      "end": "2027-02-12T16:00:00+00:00",
+      "lat": 51.8703,
+      "lon": -3.2446,
+      "url": "https://canalrivertrust.org.uk/notices/01a07afa-4c85-7f95-9001-b0e1de16b0db"
+    },
+    {
+      "id": "019dd9d2-2878-7617-a1e4-39f82fa04d90",
+      "title": "Lock 17, Stoke Bruerne",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Grand Union Canal",
+      "state": "closed",
+      "start": "2027-01-11T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 52.1366,
+      "lon": -0.9083,
+      "url": "https://canalrivertrust.org.uk/notices/019dd9d2-2878-7617-a1e4-39f82fa04d90"
     },
     {
       "id": "01a2a37e-a232-75cf-9211-7738cff70bf4",
@@ -1082,17 +1082,17 @@
       "url": "https://canalrivertrust.org.uk/notices/01a29df5-248f-7453-90d2-65e6ba636c94"
     },
     {
-      "id": "01a274af-a865-7546-b096-bbd092e3cd4d",
-      "title": "Lock 28, Hatton Flight",
-      "type": "Navigation and Towpath Closure",
+      "id": "019ef44c-5d90-7141-a185-fcdc016b9f15",
+      "title": "between Bridge 114 to Bridge 125, Llangattock & Glanusk",
+      "type": "Navigation Closure",
       "reason": "Repair",
-      "waterway": "Grand Union Canal",
+      "waterway": "Monmouthshire & Brecon Canal",
       "state": "closed",
       "start": "2027-01-04T08:00:00+00:00",
       "end": "2027-03-12T16:00:00+00:00",
-      "lat": 52.2992,
-      "lon": -1.6507,
-      "url": "https://canalrivertrust.org.uk/notices/01a274af-a865-7546-b096-bbd092e3cd4d"
+      "lat": 51.8476,
+      "lon": -3.1518,
+      "url": "https://canalrivertrust.org.uk/notices/019ef44c-5d90-7141-a185-fcdc016b9f15"
     },
     {
       "id": "01a26469-e85e-7f2e-ab41-85eacc5a48a7",
@@ -1106,6 +1106,45 @@
       "lat": 53.6854,
       "lon": -2.0931,
       "url": "https://canalrivertrust.org.uk/notices/01a26469-e85e-7f2e-ab41-85eacc5a48a7"
+    },
+    {
+      "id": "01a2364c-1d02-711b-ba3b-064fbd54339d",
+      "title": "Bridge 169 - Wright's Bridge",
+      "type": "Advice",
+      "reason": "3rd Party Works",
+      "waterway": "Trent & Mersey Canal",
+      "state": "advisory",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-01-12T17:00:00+00:00",
+      "lat": 53.1883,
+      "lon": -2.4411,
+      "url": "https://canalrivertrust.org.uk/notices/01a2364c-1d02-711b-ba3b-064fbd54339d"
+    },
+    {
+      "id": "01a21c9f-9753-7259-a4e3-4d0d305673b9",
+      "title": "lock 6, Kidderminster lock",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Staffordshire & Worcestershire Cnl",
+      "state": "closed",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-02-05T16:00:00+00:00",
+      "lat": 52.3891,
+      "lon": -2.252,
+      "url": "https://canalrivertrust.org.uk/notices/01a21c9f-9753-7259-a4e3-4d0d305673b9"
+    },
+    {
+      "id": "019fcc23-731a-70c5-8349-969f0fee728b",
+      "title": "Autherley Junction Stop Lock , Wolverhampton",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Shropshire Union Canal",
+      "state": "closed",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-03-12T16:00:00+00:00",
+      "lat": 52.6161,
+      "lon": -2.1466,
+      "url": "https://canalrivertrust.org.uk/notices/019fcc23-731a-70c5-8349-969f0fee728b"
     },
     {
       "id": "019dcf1e-a875-7b64-8bbd-737e54eb2a85",
@@ -1342,6 +1381,32 @@
       "url": "https://canalrivertrust.org.uk/notices/019de3a5-68d0-71f9-9fc0-d66dc72b150b"
     },
     {
+      "id": "01a29e6f-3ba4-705d-b0a0-f50297a2c938",
+      "title": "Advice - Grand Union Canal, Between Bridge 210, Dock Road Bridge & Bridge 205B, River Brent - River Brent & Tributaries , Brentford, Hanwell, Southall",
+      "type": "Advice",
+      "reason": "3rd Party Works",
+      "waterway": "Grand Union Canal",
+      "state": "advisory",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-04-30T16:00:00+00:00",
+      "lat": 51.5036,
+      "lon": -0.3439,
+      "url": "https://canalrivertrust.org.uk/notices/01a29e6f-3ba4-705d-b0a0-f50297a2c938"
+    },
+    {
+      "id": "019fcc5d-290e-7555-84fe-1ab9b047c747",
+      "title": "Dean Lock, Shevington, Wigan",
+      "type": "Navigation Closure",
+      "reason": "Repair",
+      "waterway": "Leeds & Liverpool Canal",
+      "state": "closed",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-01-22T16:00:00+00:00",
+      "lat": 53.5616,
+      "lon": -2.7026,
+      "url": "https://canalrivertrust.org.uk/notices/019fcc5d-290e-7555-84fe-1ab9b047c747"
+    },
+    {
       "id": "019ed031-31cc-75e9-a01b-5dfd7f00dbac",
       "title": "Lock 17, Stoke Bruerne lock flight, Towcester",
       "type": "Navigation Closure",
@@ -1381,6 +1446,32 @@
       "url": "https://canalrivertrust.org.uk/notices/019ed0d0-9108-724b-a718-2f773b48eeed"
     },
     {
+      "id": "019fcc36-672e-7a4a-8de1-235ceaf99dc2",
+      "title": "Lock 2, Hawley Lock",
+      "type": "Navigation and Towpath Closure",
+      "reason": "Repair",
+      "waterway": "Regent's Canal",
+      "state": "closed",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-02-12T16:00:00+00:00",
+      "lat": 51.541,
+      "lon": -0.1457,
+      "url": "https://canalrivertrust.org.uk/notices/019fcc36-672e-7a4a-8de1-235ceaf99dc2"
+    },
+    {
+      "id": "019fcc2e-d34c-7a33-8bfe-aa7c27f7cdfd",
+      "title": "Bridge 46, Roving Bridge",
+      "type": "Navigation Restriction",
+      "reason": "Repair",
+      "waterway": "Llangollen Canal",
+      "state": "restricted",
+      "start": "2027-01-04T08:00:00+00:00",
+      "end": "2027-02-11T16:00:00+00:00",
+      "lat": 52.912,
+      "lon": -2.761,
+      "url": "https://canalrivertrust.org.uk/notices/019fcc2e-d34c-7a33-8bfe-aa7c27f7cdfd"
+    },
+    {
       "id": "019ef448-4019-7bbb-a6b3-52e6af215cd7",
       "title": "Lock 87 Wigan",
       "type": "Navigation and Towpath Closure",
@@ -1394,17 +1485,17 @@
       "url": "https://canalrivertrust.org.uk/notices/019ef448-4019-7bbb-a6b3-52e6af215cd7"
     },
     {
-      "id": "019ef44c-5d90-7141-a185-fcdc016b9f15",
-      "title": "between Bridge 114 to Bridge 125, Llangattock & Glanusk",
-      "type": "Navigation Closure",
+      "id": "01a274af-a865-7546-b096-bbd092e3cd4d",
+      "title": "Lock 28, Hatton Flight",
+      "type": "Navigation and Towpath Closure",
       "reason": "Repair",
-      "waterway": "Monmouthshire & Brecon Canal",
+      "waterway": "Grand Union Canal",
       "state": "closed",
       "start": "2027-01-04T08:00:00+00:00",
       "end": "2027-03-12T16:00:00+00:00",
-      "lat": 51.8476,
-      "lon": -3.1518,
-      "url": "https://canalrivertrust.org.uk/notices/019ef44c-5d90-7141-a185-fcdc016b9f15"
+      "lat": 52.2992,
+      "lon": -1.6507,
+      "url": "https://canalrivertrust.org.uk/notices/01a274af-a865-7546-b096-bbd092e3cd4d"
     },
     {
       "id": "019ef465-afff-7f63-953f-1642441d831c",
@@ -1459,97 +1550,6 @@
       "url": "https://canalrivertrust.org.uk/notices/019ef4d0-212d-7581-a791-4a1aa65d45b6"
     },
     {
-      "id": "01a2364c-1d02-711b-ba3b-064fbd54339d",
-      "title": "Bridge 169 - Wright's Bridge",
-      "type": "Advice",
-      "reason": "3rd Party Works",
-      "waterway": "Trent & Mersey Canal",
-      "state": "advisory",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-01-12T17:00:00+00:00",
-      "lat": 53.1883,
-      "lon": -2.4411,
-      "url": "https://canalrivertrust.org.uk/notices/01a2364c-1d02-711b-ba3b-064fbd54339d"
-    },
-    {
-      "id": "01a21c9f-9753-7259-a4e3-4d0d305673b9",
-      "title": "lock 6, Kidderminster lock",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Staffordshire & Worcestershire Cnl",
-      "state": "closed",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-02-05T16:00:00+00:00",
-      "lat": 52.3891,
-      "lon": -2.252,
-      "url": "https://canalrivertrust.org.uk/notices/01a21c9f-9753-7259-a4e3-4d0d305673b9"
-    },
-    {
-      "id": "019fcc23-731a-70c5-8349-969f0fee728b",
-      "title": "Autherley Junction Stop Lock , Wolverhampton",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Shropshire Union Canal",
-      "state": "closed",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-03-12T16:00:00+00:00",
-      "lat": 52.6161,
-      "lon": -2.1466,
-      "url": "https://canalrivertrust.org.uk/notices/019fcc23-731a-70c5-8349-969f0fee728b"
-    },
-    {
-      "id": "019fcc2e-d34c-7a33-8bfe-aa7c27f7cdfd",
-      "title": "Bridge 46, Roving Bridge",
-      "type": "Navigation Restriction",
-      "reason": "Repair",
-      "waterway": "Llangollen Canal",
-      "state": "restricted",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-02-11T16:00:00+00:00",
-      "lat": 52.912,
-      "lon": -2.761,
-      "url": "https://canalrivertrust.org.uk/notices/019fcc2e-d34c-7a33-8bfe-aa7c27f7cdfd"
-    },
-    {
-      "id": "019fcc36-672e-7a4a-8de1-235ceaf99dc2",
-      "title": "Lock 2, Hawley Lock",
-      "type": "Navigation and Towpath Closure",
-      "reason": "Repair",
-      "waterway": "Regent's Canal",
-      "state": "closed",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-02-12T16:00:00+00:00",
-      "lat": 51.541,
-      "lon": -0.1457,
-      "url": "https://canalrivertrust.org.uk/notices/019fcc36-672e-7a4a-8de1-235ceaf99dc2"
-    },
-    {
-      "id": "019fcc5d-290e-7555-84fe-1ab9b047c747",
-      "title": "Dean Lock, Shevington, Wigan",
-      "type": "Navigation Closure",
-      "reason": "Repair",
-      "waterway": "Leeds & Liverpool Canal",
-      "state": "closed",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-01-22T16:00:00+00:00",
-      "lat": 53.5616,
-      "lon": -2.7026,
-      "url": "https://canalrivertrust.org.uk/notices/019fcc5d-290e-7555-84fe-1ab9b047c747"
-    },
-    {
-      "id": "01a29e6f-3ba4-705d-b0a0-f50297a2c938",
-      "title": "Advice - Grand Union Canal, Between Bridge 210, Dock Road Bridge & Bridge 205B, River Brent - River Brent & Tributaries , Brentford, Hanwell, Southall",
-      "type": "Advice",
-      "reason": "3rd Party Works",
-      "waterway": "Grand Union Canal",
-      "state": "advisory",
-      "start": "2027-01-04T08:00:00+00:00",
-      "end": "2027-04-30T16:00:00+00:00",
-      "lat": 51.5036,
-      "lon": -0.3439,
-      "url": "https://canalrivertrust.org.uk/notices/01a29e6f-3ba4-705d-b0a0-f50297a2c938"
-    },
-    {
       "id": "01a2a36e-65b2-786f-9ba0-7ed339553627",
       "title": "Lock 2 (Aka Lock 29) to Bridge 3, Coed Gwyllym",
       "type": "Advice",
@@ -1589,30 +1589,30 @@
       "url": "https://canalrivertrust.org.uk/notices/01a2608e-7c0a-7923-bc23-b55471412be4"
     },
     {
-      "id": "01a2840c-cd96-7c43-a5c5-2c058e870652",
-      "title": "Watford Lock Flight",
-      "type": "Navigation Closure",
-      "reason": "Information",
-      "waterway": "Leicester Line (Grand Union Canal)",
-      "state": "closed",
-      "start": "2026-12-25T10:00:00+00:00",
-      "end": "2026-12-26T15:00:00+00:00",
-      "lat": 52.3122,
-      "lon": -1.1312,
-      "url": "https://canalrivertrust.org.uk/notices/01a2840c-cd96-7c43-a5c5-2c058e870652"
+      "id": "01a2b72e-e870-7adf-822c-d5a26a584cbf",
+      "title": "Sykehouse Lock. New Junctiom Canal",
+      "type": "Navigation Restriction",
+      "reason": "Maintenance",
+      "waterway": "New Junction Canal",
+      "state": "restricted",
+      "start": "2026-12-27T11:18:00+00:00",
+      "end": null,
+      "lat": 53.6373,
+      "lon": -1.0361,
+      "url": "https://canalrivertrust.org.uk/notices/01a2b72e-e870-7adf-822c-d5a26a584cbf"
     },
     {
-      "id": "01a28409-1f03-7d40-94d6-825963f9e601",
-      "title": "Foxton Lock Flight",
-      "type": "Navigation Closure",
-      "reason": "Information",
-      "waterway": "Leicester Line (Grand Union Canal)",
-      "state": "closed",
-      "start": "2026-12-25T10:00:00+00:00",
-      "end": "2026-12-26T15:00:00+00:00",
-      "lat": 52.4988,
-      "lon": -0.9832,
-      "url": "https://canalrivertrust.org.uk/notices/01a28409-1f03-7d40-94d6-825963f9e601"
+      "id": "01a2b2d8-9570-7ee7-aa53-85f7be58de47",
+      "title": "Bosley top lock Pump out \nMacclesfield Canal ",
+      "type": "Customer Service Facility",
+      "reason": "Suspected Vandalism",
+      "waterway": "Macclesfield Canal",
+      "state": "advisory",
+      "start": "2026-12-26T14:00:00+00:00",
+      "end": null,
+      "lat": 53.1999,
+      "lon": -2.1433,
+      "url": "https://canalrivertrust.org.uk/notices/01a2b2d8-9570-7ee7-aa53-85f7be58de47"
     },
     {
       "id": "01a2a9cb-09b4-79f3-9369-55f5da3583e7",
