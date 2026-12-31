@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:47:27Z",
+  "updated": "2026-12-31T13:59:26Z",
   "source": "Canal & River Trust notices",
   "stoppages": [
     {
@@ -1563,6 +1563,19 @@
       "url": "https://canalrivertrust.org.uk/notices/01a2a36e-65b2-786f-9ba0-7ed339553627"
     },
     {
+      "id": "01a2c7c3-f8e3-7c0f-9014-803ab09b1a2a",
+      "title": "Dobson Lock Customer Service Facility",
+      "type": "Customer Service Facility",
+      "reason": "Repair",
+      "waterway": "Leeds & Liverpool Canal",
+      "state": "advisory",
+      "start": "2026-12-30T16:45:00+00:00",
+      "end": null,
+      "lat": 53.8398,
+      "lon": -1.7162,
+      "url": "https://canalrivertrust.org.uk/notices/01a2c7c3-f8e3-7c0f-9014-803ab09b1a2a"
+    },
+    {
       "id": "01a2c711-fd1b-749d-85aa-84d6fce37af9",
       "title": "Lock 30 Grants lock",
       "type": "Advice",
@@ -1587,19 +1600,6 @@
       "lat": 51.6347,
       "lon": -0.4666,
       "url": "https://canalrivertrust.org.uk/notices/01a2c21c-d09e-7d79-844d-cd91fd3c8027"
-    },
-    {
-      "id": "01a2c13a-8730-7c47-9480-89685f0f5e7d",
-      "title": "Knowle Elsan ",
-      "type": "Customer Service Facility",
-      "reason": "Repair",
-      "waterway": "Grand Union Canal",
-      "state": "advisory",
-      "start": "2026-12-29T10:00:00+00:00",
-      "end": null,
-      "lat": 52.385,
-      "lon": -1.7232,
-      "url": "https://canalrivertrust.org.uk/notices/01a2c13a-8730-7c47-9480-89685f0f5e7d"
     },
     {
       "id": "01a2bd71-f8fa-7157-98cd-91c5fe8b6cb4",
